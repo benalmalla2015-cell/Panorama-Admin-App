@@ -1,0 +1,62 @@
+تعليمات إضافة البيانات التجريبية يدوياً في Firebase Console:
+
+1. افتح Firebase Console: https://console.firebase.google.com/project/yanabieperfumes-cc2b2/firestore
+2. انتقل إلى مجموعة "panorama"
+3. أضف مستند جديد بالبيانات التالية:
+
+المستند (Tour):
+{
+  "title": "متجر تجريبي",
+  "titleEnglish": "Test Store",
+  "image": "https://images.unsplash.com/photo-1554080353-a576cf803bda"
+}
+
+4. بعد إنشاء المستند، انسخ الـ ID الخاص به (سيكون مثل: abc123xyz)
+
+5. داخل هذا المستند، أنشئ مجموعة فرعية باسم "panoramas"
+
+6. أضف مستندين داخل هذه المجموعة الفرعية:
+
+المشهد 1 (Scene 1):
+{
+  "image": "https://images.unsplash.com/photo-1554080353-a576cf803bda",
+  "hotspots": [
+    {
+      "action": "navigate",
+      "latitude": 0.0,
+      "longitude": 0.0,
+      "target": "[ID المشهد 2]" // انسخ ID المشهد 2 بعد إنشائه
+    },
+    {
+      "action": "product",
+      "latitude": 10.0,
+      "longitude": 20.0,
+      "productId": 1,
+      "productName": "عطر تجريبي 1"
+    },
+    {
+      "action": "product",
+      "latitude": -10.0,
+      "longitude": -20.0,
+      "productId": 2,
+      "productName": "عطر تجريبي 2"
+    }
+  ]
+}
+
+المشهد 2 (Scene 2):
+{
+  "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8",
+  "hotspots": [
+    {
+      "action": "navigate",
+      "latitude": 0.0,
+      "longitude": 0.0,
+      "target": "[ID المشهد 1]" // انسخ ID المشهد 1
+    }
+  ]
+}
+
+7. بعد إنشاء المشهد 1 والمشهد 2، عد وحدث المشهد 1 لوضع ID المشهد 2 في حقل "target"
+
+ملاحظة: البحث عن المنتج يعمل بالفعل في التطبيق، حيث يتم الاتصال بـ Laravel API على yanabieperfumes.com

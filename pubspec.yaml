@@ -1,0 +1,35 @@
+name: panorama_admin_app
+description: "Yanabie Panorama Admin – manage 360° tours and product hotspots."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase (yanabieperfumes-cc2b2)
+  firebase_core: ^4.4.0
+  cloud_firestore: ^6.0.2
+  firebase_storage: ^13.0.2
+
+  # Panorama
+  panorama_viewer: ^2.0.7
+
+  # UI / utilities
+  cached_network_image: ^3.4.1
+  image_picker: ^1.2.1
+  dio: ^5.9.1
+  shared_preferences: ^2.5.4
+  provider: ^6.1.5+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

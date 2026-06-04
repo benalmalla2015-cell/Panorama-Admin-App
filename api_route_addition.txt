@@ -1,0 +1,5 @@
+// Add this line to your routes/api.php file
+use App\Http\Controllers\Api\PanoramaController;
+
+// Add this route inside your API routes (preferably with admin middleware if available)
+Route::post('/admin/panorama/upload', [PanoramaController::class, 'upload']);

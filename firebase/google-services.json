@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "975439065475",
+    "project_id": "yanabieperfumes-cc2b2",
+    "storage_bucket": "yanabieperfumes-cc2b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:975439065475:android:39f4e43ce338f905a346b6",
+        "android_client_info": {
+          "package_name": "com.sixamtech.sixvalley"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "975439065475-0onl33h80dfb40bu48vssv8d2g7366l2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sixamtech.sixvalley",
+            "certificate_hash": "3853535cc1e6eddf79309f08db739f6c88dccb48"
+          }
+        },
+        {
+          "client_id": "975439065475-3ar7gg3lmuvdclbrjab2r08im9a7b0k3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRR7LqYv8x4oO5tSkXDS24H_mAYJaWYo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "975439065475-3ar7gg3lmuvdclbrjab2r08im9a7b0k3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "975439065475-d837vupt505otb1tb9l92qauva8l17ou.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sixamtech.sixValley"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
